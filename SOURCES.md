@@ -1,11 +1,11 @@
 # EmeraCraft — sources des fonds d'écran
 
-Les pages ci-dessous indiquent explicitement une licence permettant la réutilisation. Les images binaires ne sont pas encore stockées dans ce dépôt : ce fichier conserve les sources et les crédits/licences vérifiés.
+Les pages ci-dessous indiquent explicitement une licence permettant la réutilisation. Les images binaires ne sont pas encore stockées dans ce dépôt : ce fichier conserve les sources et les licences vérifiées.
 
 ## Fonds voxel / Minecraft-inspired — CC0
 
 - **Lush blocky voxel sandbox landscape at warm golden** — CC0, partage et modification autorisés sans attribution.  
-  Source : https://www.summerengine.com/asset-store/image-lush-blocky-voxel-landscape-at-warm-208b8f98
+  Source : https://www.summerengine.com/asset-store/image-lush-blocky-voxel-sandbox-landscape-at-warm-208b8f98
 
 - **Rolling Grass Highlands** — CC0, partage et modification autorisés sans attribution.  
   Source : https://www.summerengine.com/asset-store/rolling-grass-highlands-310839e6
